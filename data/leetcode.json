@@ -1,25 +1,25 @@
 {
   "username": "architsingh5",
-  "updated": "2026-11-23",
-  "solved": 818,
+  "updated": "2026-11-30",
+  "solved": 820,
   "acceptance": 69.4,
-  "ranking": 66367,
+  "ranking": 66144,
   "badges": 16,
   "difficulty": [
     {
       "name": "Easy",
       "solved": 300,
-      "total": 978
+      "total": 979
     },
     {
       "name": "Medium",
-      "solved": 443,
-      "total": 2152
+      "solved": 444,
+      "total": 2154
     },
     {
       "name": "Hard",
-      "solved": 75,
-      "total": 993
+      "solved": 76,
+      "total": 995
     }
   ],
   "languages": [
@@ -29,7 +29,7 @@
     },
     {
       "name": "Java",
-      "solved": 114
+      "solved": 117
     },
     {
       "name": "MySQL",
@@ -39,7 +39,7 @@
   "topics": [
     {
       "name": "Array",
-      "solved": 443
+      "solved": 445
     },
     {
       "name": "String",
@@ -51,7 +51,7 @@
     },
     {
       "name": "Dynamic Programming",
-      "solved": 111
+      "solved": 113
     },
     {
       "name": "Sorting",
